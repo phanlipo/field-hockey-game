@@ -4,6 +4,13 @@
 |---|---|---|
 | Noto Sans, Noto Sans Devanagari, Noto Nastaliq Urdu (Regular, Bold) | [github.com/notofonts](https://github.com/notofonts) | SIL Open Font License 1.1, see [OFL-Noto.txt](OFL-Noto.txt) |
 | Flags of the twelve nations | [flagcdn.com](https://flagcdn.com) (image source of restcountries.com) | Public domain |
+| Whistle | Resynthesised from "Referee whistle blow, gymnasium.wav" by SpliceSound, [freesound.org/s/218318](https://freesound.org/s/218318/) | CC0 1.0 |
+| Receive | Resynthesised from "Hitting with a hockey stick" by Luisa_Sanchez, [freesound.org/s/813416](https://freesound.org/s/813416/) | CC0 1.0 |
+| Ball on body, ball on ground | Resynthesised from "Soccer ball kick" by Luisa_Sanchez, [freesound.org/s/813402](https://freesound.org/s/813402/) | CC0 1.0 |
+| Side board | Resynthesised from "hockey outdoor puck hit board clean cu.flac" by kyles, [freesound.org/s/450719](https://freesound.org/s/450719/) | CC0 1.0 |
+| Goalpost, crossbar | Resynthesised from "Metal Pole Hit" by NapierFreesound, [freesound.org/s/710866](https://freesound.org/s/710866/) | CC0 1.0 |
+| Hit, push, goal backboard, crowd, goal cheer, crowd murmur | **AI-generated** with Stable Audio 3 (small-sfx), then resynthesised | Stability AI Community License |
+| Player models and animations | [mixamo.com](https://www.mixamo.com) (Adobe); women's figure modified from the Mixamo character | Mixamo terms: royalty-free use within the game, no redistribution as raw files |
 | Game engine | Unity 6 | Unity Terms of Service |
 
-Sounds, player models, stadium, logo and code are the project's own work. Teams carry real country names and flags but fictional players; there are no federation logos and no real kit designs.
+Menu sounds, stadium, logo and code are the project's own work. Teams carry real country names and flags but fictional players; there are no federation logos and no real kit designs.
