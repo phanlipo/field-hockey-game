@@ -2,6 +2,11 @@
 
 `tools/Publish.ps1` uses the section of the released version as release notes.
 
+## 0.2.1
+
+- **Install the web version as an app** on phone, tablet or PC: it starts full screen from its own icon.
+- **Play offline:** once loaded completely, the web version also starts without an internet connection. New versions still arrive automatically when you are online.
+
 ## 0.2.0
 
 - **Tournament:** two groups, semi-finals and final; your progress is saved. Results of the other matches depend on team strength.

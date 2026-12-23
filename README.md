@@ -40,7 +40,7 @@
 
 ## Play or install
 
-**In the browser** (Chrome, Edge, Firefox or Safari on a PC, Mac or tablet): open [the web version](https://phanlipo.github.io/field-hockey-game/). The first start downloads about 23 MB; after that the browser keeps the game. On a tablet or phone, hold it sideways: touch controls appear as soon as you touch the screen.
+**In the browser** (Chrome, Edge, Firefox or Safari on a PC, Mac or tablet): open [the web version](https://phanlipo.github.io/field-hockey-game/). The first start downloads about 23 MB; after that the browser keeps the game and it also starts without an internet connection. You can install it like an app: choose “Install” in the menu of Chrome or Edge, or “Share → Add to Home Screen” on iPhone and iPad (then open it once while online). On a tablet or phone, hold it sideways: touch controls appear as soon as you touch the screen.
 
 **Windows:**
 
