@@ -30,6 +30,7 @@
 - **Feels like match day.** Two umpires signal every decision, the crowd reacts, and goals are replayed from a second camera.
 - **Eight languages:** English, German, Dutch, Spanish, French, Hindi, Urdu and Malay.
 - **Easy to start.** Seven short guided exercises teach every stroke; free training lets you practise on your own.
+- **Watch it, then play it.** Short scenes show receiving, shooting, tackling, penalty corners, the shootout and more with the keys they need. Then it is your turn, every time against a different situation.
 
 | | |
 |---|---|

@@ -2,6 +2,20 @@
 
 `tools/Publish.ps1` uses the section of the released version as release notes.
 
+## 0.3.0
+
+- **Technique and set piece scenes:** watch short scenes of 5 to 10 seconds against real computer opponents, see which keys are used, then play them yourself. Receiving, passing, shooting, dribbling and tackling, plus penalty corners, penalty stroke, shootout, free hit and bully, indoors and outdoors.
+- **New body movement:** strokes, blocks, flicks and receiving were rebuilt after coaching videos. Players stand side-on, use their whole body and receive the ball with a giving stick.
+- **Real contact:** players no longer run through each other, sticks and legs block the ball, and tackles depend on where you stand. Reaching through an opponent is a foul.
+- **Goalkeeper:** always faces the ball, saves with legs and kickers, uses the hands for high balls and lies down only for low, wide shots.
+- **Indoor hockey plays like indoor hockey:** wide attacks along the boards, a compact block in defence and passes off the boards.
+- **Match flow without jumps:** players walk to free hits, quick free hits are possible, and ball kids throw in a new ball.
+- **Substitutes, suspended players and the bench** are visible at the side line; substitutions happen on foot.
+- **Shootout and penalty strokes:** the computer feints, pulls the ball back or shoots early; at the stroke you can send the goalkeeper the wrong way.
+- **Counter-attacks from penalty corners:** outdoors, one or two attackers stay back as cover, and the defence looks for the long pass to its players at the halfway line.
+- **Bully as a reaction duel:** wait until the sticks touch, then be faster than your opponent.
+- **All eight languages are complete again.**
+
 ## 0.2.1
 
 - **Install the web version as an app** on phone, tablet or PC: it starts full screen from its own icon.
