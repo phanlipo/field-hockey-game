@@ -2,6 +2,15 @@
 
 `tools/Publish.ps1` uses the section of the released version as release notes.
 
+## 0.4.1
+
+- **Save penalty strokes yourself:** when the opponent takes a stroke, you are the goalkeeper. An arrow shows the corner the taker is aiming at; hold the direction you want your goalkeeper to go. Stronger opponents switch corners more often at the last moment.
+- **New practice scene** “Save a penalty stroke”, indoors and outdoors.
+- **New camera for penalty strokes:** from behind the taker, so left and right are the corners of the goal. It also works for two players on one screen.
+- **Stars are earned fairly:** each situation counts once, so more stars need new situations. Leaving a scene early ends your run in a row. Stars you already have stay.
+- **Reset progress:** start over from the achievements page. Your settings stay.
+- **Web version:** no more error messages in the browser console from building the stadium.
+
 ## 0.4.0
 
 - **Stars and unlocks:** earn up to three stars in every technique scene you play yourself, plus stars for eleven challenges such as winning without conceding or scoring from a penalty corner. Stars open shootout as its own mode, the tournament, the season and the hard level.
