@@ -31,6 +31,7 @@
 - **Eight languages:** English, German, Dutch, Spanish, French, Hindi, Urdu and Malay.
 - **Easy to start.** Seven short guided exercises teach every stroke; free training lets you practise on your own.
 - **Watch it, then play it.** Short scenes show receiving, shooting, tackling, penalty corners, the shootout and more with the keys they need. Then it is your turn, every time against a different situation.
+- **Earn stars, unlock more.** Technique scenes and challenges bring stars that open the tournament, the season, the hard level, special kits and coloured balls.
 
 | | |
 |---|---|

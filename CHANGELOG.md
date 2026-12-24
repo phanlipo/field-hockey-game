@@ -2,6 +2,16 @@
 
 `tools/Publish.ps1` uses the section of the released version as release notes.
 
+## 0.4.0
+
+- **Stars and unlocks:** earn up to three stars in every technique scene you play yourself, plus stars for eleven challenges such as winning without conceding or scoring from a penalty corner. Stars open shootout as its own mode, the tournament, the season and the hard level.
+- **Special kits and balls:** three kits for your team and three ball colours to unlock. They only change the look, never the play.
+- **Achievements page:** see what you have done and what comes next. Progress is saved on your device.
+- **Already playing?** If you have a saved tournament or season, or play on hard, you keep access to it.
+- **More drive towards goal:** the computer attacks more directly, and defenders and goalkeepers react better in return.
+- **Watching on a phone** now shows only the pause button, without the playing controls.
+- **Settings are saved immediately**, also in the web version.
+
 ## 0.3.0
 
 - **Technique and set piece scenes:** watch short scenes of 5 to 10 seconds against real computer opponents, see which keys are used, then play them yourself. Receiving, passing, shooting, dribbling and tackling, plus penalty corners, penalty stroke, shootout, free hit and bully, indoors and outdoors.
