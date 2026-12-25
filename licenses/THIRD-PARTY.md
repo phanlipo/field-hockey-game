@@ -9,7 +9,7 @@
 | Ball on body, ball on ground | Resynthesised from "Soccer ball kick" by Luisa_Sanchez, [freesound.org/s/813402](https://freesound.org/s/813402/) | CC0 1.0 |
 | Side board | Resynthesised from "hockey outdoor puck hit board clean cu.flac" by kyles, [freesound.org/s/450719](https://freesound.org/s/450719/) | CC0 1.0 |
 | Goalpost, crossbar | Resynthesised from "Metal Pole Hit" by NapierFreesound, [freesound.org/s/710866](https://freesound.org/s/710866/) | CC0 1.0 |
-| Hit, push, goal backboard, crowd, goal cheer, crowd murmur | **AI-generated** with Stable Audio 3 (small-sfx), then resynthesised | Stability AI Community License |
+| Hit, push, goal backboard, crowd, goal cheer, crowd murmur, applause, clapping, stomping and drums of the fans | **AI-generated** with Stable Audio 3 (small-sfx), then resynthesised | Stability AI Community License |
 | Player models and animations | [mixamo.com](https://www.mixamo.com) (Adobe); women's figure modified from the Mixamo character | Mixamo terms: royalty-free use within the game, no redistribution as raw files |
 | Game engine | Unity 6 | Unity Terms of Service |
 

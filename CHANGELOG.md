@@ -2,6 +2,15 @@
 
 `tools/Publish.ps1` uses the section of the released version as release notes.
 
+## 0.4.2
+
+- **The fans clap and drum:** at the start of a match, before penalty corners, penalty strokes and shootout attempts, after goals, in a close finish and after a win. As soon as the shot is taken they go quiet, so you hear the ball and the stick.
+- **More life in the stands:** tension builds before the shot, the crowd groans at missed chances and applauds at the end of each period. The indoor hall has its own sound.
+- **Crowd volume:** a new setting, separate from the overall volume.
+- **Fixed:** the whistle for the first centre pass was missing.
+- **Fixed:** changing tactics while only watching a match could cause an error.
+- **Web version:** the browser console stays clean.
+
 ## 0.4.1
 
 - **Save penalty strokes yourself:** when the opponent takes a stroke, you are the goalkeeper. An arrow shows the corner the taker is aiming at; hold the direction you want your goalkeeper to go. Stronger opponents switch corners more often at the last moment.
