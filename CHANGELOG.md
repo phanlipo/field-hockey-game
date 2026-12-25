@@ -2,6 +2,10 @@
 
 `tools/Publish.ps1` uses the section of the released version as release notes.
 
+## 0.4.3
+
+- **The fans sing:** after a goal and after a win you may now hear the fan song “Bumalaka Hockey”, taking turns with the drums. The win celebration lasts longer.
+
 ## 0.4.2
 
 - **The fans clap and drum:** at the start of a match, before penalty corners, penalty strokes and shootout attempts, after goals, in a close finish and after a win. As soon as the shot is taken they go quiet, so you hear the ball and the stick.
