@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <!-- Eigene Vorlage (D28): das Spiel füllt immer das ganze Fenster, auf PC, Tablet und Handy -->
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#08101f">
+    <title>Field Hockey</title>
+    <link rel="icon" type="image/png" href="TemplateData/logo.png">
+    <!-- Als App installierbar (D52): Manifest für Android und PC, die übrigen Angaben für iPhone und iPad -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="TemplateData/apple-touch-icon.png">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Field Hockey">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <style>
+      html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #08101f; }
+      body { position: fixed; inset: 0; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+      #game { position: absolute; inset: 0; }
+      #unity-canvas { width: 100%; height: 100%; display: block; background: #08101f; outline: none; }
+      #loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4vmin; }
+      #loading img { width: 22vmin; height: 22vmin; border-radius: 4.4vmin; box-shadow: 0 1vmin 4vmin rgba(0, 0, 0, 0.45); }
+      #bar { width: 40vmin; height: 1.2vmin; min-height: 6px; border-radius: 1vmin; background: rgba(255, 255, 255, 0.14); overflow: hidden; }
+      #bar div { width: 0; height: 100%; background: #ff730f; transition: width 0.2s; }
+      #warning { position: absolute; left: 50%; top: 2vmin; transform: translateX(-50%); max-width: 90%; font: 14px sans-serif; color: #08101f; display: none; }
+      #warning div { padding: 10px 14px; border-radius: 8px; margin-bottom: 6px; background: #ffd34d; }
+      #warning div.error { background: #ff5a4d; color: #fff; }
+      /* Handy hochkant: Hinweis zum Drehen (nur ein Bild, damit es in jeder Sprache passt) */
+      #rotate { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; background: #08101f; }
+      #rotate svg { width: 30vmin; height: 30vmin; animation: turn 2.4s ease-in-out infinite; }
+      @keyframes turn { 0%, 30% { transform: rotate(0deg); } 60%, 100% { transform: rotate(-90deg); } }
+      @media (orientation: portrait) and (pointer: coarse) { #rotate { display: flex; } }
+    </style>
+  </head>
+  <body>
+    <div id="game">
+      <canvas id="unity-canvas" tabindex="-1"></canvas>
+      <div id="loading">
+        <img src="TemplateData/logo.png" alt="">
+        <div id="bar"><div></div></div>
+      </div>
+      <div id="warning"></div>
+      <div id="rotate">
+        <svg viewBox="0 0 100 100" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="30" y="12" width="40" height="76" rx="7"></rect>
+          <line x1="45" y1="78" x2="55" y2="78"></line>
+        </svg>
+      </div>
+    </div>
+    <script>
+      var canvas = document.querySelector("#unity-canvas");
+
+      function unityShowBanner(msg, type) {
+        var banner = document.querySelector("#warning");
+        var div = document.createElement("div");
+        div.textContent = msg;
+        if (type == "error") div.className = "error";
+        banner.appendChild(div);
+        banner.style.display = "block";
+        if (type != "error")
+          setTimeout(function () {
+            banner.removeChild(div);
+            banner.style.display = banner.children.length ? "block" : "none";
+          }, 5000);
+      }
+
+      var buildUrl = "Build";
+      var config = {
+        arguments: [],
+        dataUrl: buildUrl + "/4f5cf9178b3d1ca19b7f06ae4341f88d.data.unityweb",
+        frameworkUrl: buildUrl + "/36a2cee47db91361aca9f6fce6af6d8f.framework.js.unityweb",
+        codeUrl: buildUrl + "/d1dd9120d82d8b9d211995f11e618901.wasm.unityweb",
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: "FieldHockey",
+        productName: "Field Hockey",
+        productVersion: "0.4.3",
+        showBanner: unityShowBanner,
+        // Spielstand und Einstellungen sichert der Browser nach jeder Änderung von selbst
+        autoSyncPersistentDataPath: true,
+        // Keine eigene Pixeldichte (devicePixelRatio): Unity rechnet die Oberfläche mit der echten, sonst rutschen Knöpfe aus dem Bild
+      };
+
+      // Unitys Hinweise beim Start (Grafikkarte, Speicher, Töne) nur mit "?debug" in der Adresse. Warnungen und Fehler
+      // kommen immer; meldet Unity einen Fehler nur als Hinweis, wird eine Warnung daraus.
+      if (!location.search.startsWith("?debug"))
+        console.log = console.info = function (message) {
+          if (/error|fail|exception|unable/i.test(message))
+            console.warn.apply(console, arguments);
+        };
+
+      var script = document.createElement("script");
+      script.src = buildUrl + "/b7112d8dce17e30ec0252143a8287ff5.loader.js";
+      script.onload = function () {
+        var bar = document.querySelector("#bar div");
+        createUnityInstance(canvas, config, function (progress) {
+          bar.style.width = 100 * progress + "%";
+        }).then(function () {
+          document.querySelector("#loading").style.display = "none";
+          canvas.focus();
+          // Offline-Speicher erst jetzt: Er übernimmt die gerade geladenen Dateien und bremst den ersten Start nicht
+          if ("serviceWorker" in navigator)
+            navigator.serviceWorker.register("sw.js").catch(function (error) {
+              console.warn("Offline-Speicher nicht verfügbar:", error);
+            });
+        }).catch(function (message) {
+          unityShowBanner(message, "error");
+        });
+      };
+      document.body.appendChild(script);
+    </script>
+  </body>
+</html>

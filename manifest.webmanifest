@@ -1,0 +1,16 @@
+{
+  "name": "Field Hockey",
+  "short_name": "Field Hockey",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#08101f",
+  "theme_color": "#08101f",
+  "categories": ["games", "sports"],
+  "icons": [
+    { "src": "TemplateData/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "TemplateData/logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "TemplateData/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
