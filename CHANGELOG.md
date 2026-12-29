@@ -2,6 +2,17 @@
 
 `tools/Publish.ps1` uses the section of the released version as release notes.
 
+## 0.5.0
+
+- Players follow the ball with their hips, shoulders and grip when defending. Side steps, turns and running strides have been refined.
+- Goalkeepers keep their kickers above the surface as they recover from a sliding save.
+- Updated player builds, hairstyles, kits and goalkeeper pads, with new lighting and shadows on both surfaces.
+- Fixed reversed advertising on the boards.
+- Goalkeepers stay between the posts when closing down a breakaway and crouch as the ball approaches.
+- Teammates look for an alternative run when a defender blocks the short pass.
+- Players shift their weight as they accelerate, brake and change direction.
+- The ball carrier’s name sits higher. Restart banners retain the reason for the foul.
+
 ## 0.4.3
 
 - **The fans sing:** after a goal and after a win you may now hear the fan song “Bumalaka Hockey”, taking turns with the drums. The win celebration lasts longer.
