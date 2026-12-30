@@ -2,6 +2,15 @@
 
 `tools/Publish.ps1` uses the section of the released version as release notes.
 
+## 0.6.0
+
+- Players lean into changes of direction and glance down when switching stick sides. Goalkeepers recover more gradually after sliding saves.
+- Refined hairstyles, faces, kit fit and fabric detail. Softer outdoor shadows make players easier to see.
+- Supporters wear team colours in sections. Fans who stay seated no longer bounce when others celebrate.
+- Updated the parquet and artificial turf, rounded the penalty spots and continued the dashed markings across the shooting circles.
+- Fixed shots near goal corners moving the wrong part of the net. Ripples now spread from the point of impact.
+- Shortened ball trails in close-ups and stopped water splashes when the ball is repositioned.
+
 ## 0.5.0
 
 - Players follow the ball with their hips, shoulders and grip when defending. Side steps, turns and running strides have been refined.
